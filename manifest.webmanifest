@@ -1,0 +1,32 @@
+{
+  "name": "مروة حمدى — كاتبة وروائية",
+  "short_name": "مروة حمدى",
+  "description": "الصفحة الرسمية للكاتبة مروة حمدى: روايات وخواطر وقصص قصيرة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#14432F",
+  "background_color": "#fbf5e9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
