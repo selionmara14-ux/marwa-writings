@@ -1,4 +1,4 @@
-const CACHE = 'marwa-writings-v1';
+const CACHE = 'marwa-writings-v2';
 const PAGES = [
   "./",
   "./index.html",
@@ -34,6 +34,7 @@ const ASSETS = [
   "./images/cover-qabla.svg",
   "./images/favicon.svg",
   "./images/hero-ornament.svg",
+  "./images/khawater-ashtaq-ila-nafsi.jpg",
   "./js/main.js",
   "./manifest.webmanifest"
 ];
