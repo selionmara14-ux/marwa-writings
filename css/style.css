@@ -810,6 +810,32 @@ button {
   margin-top: 1rem;
 }
 
+.khatira-art {
+  margin: 1.25rem auto 0.5rem;
+  max-width: 520px;
+  padding: 0.5rem;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+}
+
+.khatira-art img {
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius-sm) - 4px);
+}
+
+.khatira-art + p {
+  margin-top: 1.1rem;
+}
+
+@media (max-width: 640px) {
+  .khatira-art {
+    max-width: 100%;
+  }
+}
+
 .about-grid {
   display: grid;
   gap: clamp(1.6rem, 4vw, 3rem);
