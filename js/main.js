@@ -1,18 +1,13 @@
-/* ============================================================
-   الموقع الشخصي — مروة حمدى
-   سكربت واحد مشترك بين كل الصفحات
-   ============================================================ */
+
 (function () {
   "use strict";
 
-  /* ---------- 0. أدوات مساعدة ---------- */
   function toArabicDigits(value) {
     return String(value).replace(/[0-9]/g, function (digit) {
       return "٠١٢٣٤٥٦٧٨٩"[Number(digit)];
     });
   }
 
-  /* ---------- 1. الوضع الليلي ---------- */
   var root = document.documentElement;
   var themeToggle = document.getElementById("themeToggle");
 
@@ -44,7 +39,6 @@
     });
   }
 
-  /* ---------- 2. قائمة الموبايل ---------- */
   var navToggle = document.getElementById("navToggle");
   var siteNav = document.getElementById("siteNav");
 
@@ -90,7 +84,6 @@
     });
   }
 
-  /* ---------- 3. أكورديون الخواطر ---------- */
   var accButtons = document.querySelectorAll(".acc-btn");
 
   Array.prototype.forEach.call(accButtons, function (btn) {
@@ -104,7 +97,6 @@
     });
   });
 
-  /* ---------- 4. فلترة الأعمال ---------- */
   var filterButtons = document.querySelectorAll(".filter-btn");
   var worksGrid = document.getElementById("worksGrid");
   var filterStatus = document.getElementById("filterStatus");
@@ -141,7 +133,6 @@
     });
   }
 
-  /* ---------- 5. التحقق من نموذج التواصل ---------- */
   var form = document.getElementById("contactForm");
   var formStatus = document.getElementById("formStatus");
 
@@ -234,7 +225,6 @@
     });
   }
 
-  /* ---------- 6. سنة التذييل ---------- */
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
