@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://selionmara14-ux.github.io/marwa-writings/sitemap.xml
