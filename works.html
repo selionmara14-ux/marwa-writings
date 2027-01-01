@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#14432F">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="theme.css">
   <script>
     (function () {
       try {
@@ -239,5 +240,14 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script>
+  (function(){
+    var sel=".hero-copy,.hero-art,.section-head,.work-card,.pillar,.kha-block,.cta,.platform-list,.about-card,.bio-text,.timeline li";
+    var els=document.querySelectorAll(sel);
+    if(!("IntersectionObserver" in window)){for(var i=0;i<els.length;i++){els[i].classList.add("is-in")}return;}
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("is-in");io.unobserve(x.target);}})},{rootMargin:"0px 0px -6% 0px",threshold:0.06});
+    for(var j=0;j<els.length;j++){els[j].classList.add("reveal");io.observe(els[j]);}
+  })();
+  </script>
 </body>
 </html>
